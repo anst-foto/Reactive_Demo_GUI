@@ -1,0 +1,9 @@
+﻿<Application x:Class="Reactive_Demo_GUI.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:Reactive_Demo_GUI"
+             StartupUri="Views/MainWindow.xaml">
+    <Application.Resources>
+        <ResourceDictionary Source="BaseStyles.xaml"/>
+    </Application.Resources>
+</Application>
